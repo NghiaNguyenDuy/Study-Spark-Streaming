@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+venv/
+
+# Spark / Streaming
+data/stream_in/
+data/checkpoints/
+data/output_predictions/
+data/output_metrics/
+
+# Large data
+data/source_full/batches_by_hour/
+data/source_full/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Logs
+*.log
